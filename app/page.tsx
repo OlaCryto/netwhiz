@@ -99,7 +99,7 @@ export default function Home() {
         <section className="showcase">
           <div className="showcase-section-h">
             <h2>Selected Work</h2>
-            <span className="count">03 projects</span>
+            <span className="count">04 projects</span>
           </div>
 
           {/* Cravely */}
@@ -340,6 +340,85 @@ export default function Home() {
                 <strong>Owned</strong>
                 Protocol design, economy layer, marketplace backend, landing
                 page, SDK extensions
+              </div>
+            </div>
+          </article>
+          {/* ArenaTrade Redesign */}
+          <article className="showcase-item" id="arenatrade">
+            <div className="showcase-meta-row">
+              <span className="showcase-tag">Design Concept · Full-Stack</span>
+              <span className="showcase-meta-right">
+                Solo Designer &amp; Developer · 2026
+              </span>
+            </div>
+            <h2 className="showcase-title">ArenaTrade Redesign</h2>
+            <p className="showcase-tagline">
+              A full interactive concept rebuild of the ArenaTrade launchpad —
+              every page live and clickable, real API data, animations that make
+              the product feel alive.
+            </p>
+
+            <div
+              className="showcase-cover"
+              style={{ background: "#0d0d0d", padding: "var(--s-6)" }}
+            >
+              <Image
+                src="/assets/arenatrade/home-full.png"
+                alt="ArenaTrade redesign — token launchpad home with live gainers and trending feed"
+                width={2880}
+                height={1560}
+                sizes="(max-width: 720px) 100vw, 700px"
+                style={{
+                  borderRadius: "var(--r-md)",
+                  boxShadow: "0 24px 64px -16px rgba(0,0,0,0.6)",
+                  maxHeight: "620px",
+                  width: "auto",
+                  height: "auto",
+                }}
+              />
+            </div>
+
+            <div className="showcase-body">
+              <div>
+                <p>
+                  A concept that answers one question: how should the ArenaTrade
+                  launchpad feel if the interaction design matched the energy of
+                  what trades on it? Every surface — home, memescope, launch
+                  flow, token detail page — is fully built and clickable on
+                  desktop and mobile, with live‑animated numbers, sliding token
+                  rows, graduation bursts, and a bonding‑curve that loops so the
+                  demo never goes static.
+                </p>
+                <p>
+                  Data mirrors the real ArenaTrade API so charts, market caps,
+                  and token metadata are authentic, not mocked.{" "}
+                  <a
+                    href="https://arenatrade-redesign.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      fontWeight: 600,
+                      borderBottom: "1px solid var(--ink)",
+                      color: "var(--ink)",
+                    }}
+                  >
+                    View live demo →
+                  </a>
+                </p>
+              </div>
+              <div className="showcase-stack">
+                <strong>Pages</strong>
+                Home, Memescope, Launch Token (Easy + Pro mode), Token detail
+                page — all responsive
+                <strong>Animation system</strong>
+                LiveNumber digit transitions, real‑time row slide‑ins,
+                graduation burst, bonding‑curve fill loop, chart pulse dot
+                <strong>Stack</strong>
+                Next.js, TypeScript, Fastify, Tailwind, Framer Motion,
+                NumberFlow
+                <strong>Owned</strong>
+                Full redesign — UX architecture, visual system, frontend,
+                backend data mirror
               </div>
             </div>
           </article>
