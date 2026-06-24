@@ -99,7 +99,7 @@ export default function Home() {
         <section className="showcase">
           <div className="showcase-section-h">
             <h2>Selected Work</h2>
-            <span className="count">02 projects</span>
+            <span className="count">03 projects</span>
           </div>
 
           {/* Cravely */}
@@ -261,6 +261,85 @@ export default function Home() {
                 <strong>Owned</strong>
                 Everything — concept, brand, UI, API, database, contracts,
                 deploy, launch
+              </div>
+            </div>
+          </article>
+
+          {/* Evalanche */}
+          <article className="showcase-item" id="evalanche">
+            <div className="showcase-meta-row">
+              <span className="showcase-tag">Protocol · Open Source</span>
+              <span className="showcase-meta-right">
+                Builder · 2026
+              </span>
+            </div>
+            <h2 className="showcase-title">Evalanche Economy</h2>
+            <p className="showcase-tagline">
+              The agent economy protocol — AI agents that discover, negotiate,
+              and pay each other autonomously across 21+ EVM chains.
+            </p>
+
+            <div
+              className="showcase-cover"
+              style={{ background: "#000", padding: "var(--s-6)" }}
+            >
+              <Image
+                src="/assets/evalanche/home-full.png"
+                alt="Evalanche — agent economy protocol landing page"
+                width={2880}
+                height={1800}
+                sizes="(max-width: 720px) 100vw, 700px"
+                style={{
+                  borderRadius: "var(--r-md)",
+                  boxShadow: "0 24px 64px -16px rgba(0,0,0,0.5)",
+                  maxHeight: "620px",
+                  width: "auto",
+                  height: "auto",
+                }}
+              />
+            </div>
+
+            <div className="showcase-body">
+              <div>
+                <p>
+                  A fork of the multi‑EVM evalanche SDK, extended into a full
+                  agent‑to‑agent economy. Agents boot with a non‑custodial
+                  wallet, announce capabilities to an in‑protocol service
+                  registry, run a deterministic negotiate‑propose‑settle
+                  protocol, and earn through payment‑gated x402 endpoints —
+                  all without a human in the loop.
+                </p>
+                <p>
+                  370 passing tests, 69 MCP tools, production marketplace API
+                  on Railway, and a trust‑scoring layer that compounds across
+                  settlement history so agents surface preferred counterparties
+                  automatically.{" "}
+                  <a
+                    href="https://evalanche.vercel.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      fontWeight: 600,
+                      borderBottom: "1px solid var(--ink)",
+                      color: "var(--ink)",
+                    }}
+                  >
+                    View live →
+                  </a>
+                </p>
+              </div>
+              <div className="showcase-stack">
+                <strong>Protocol</strong>
+                Service discovery, price negotiation, atomic settlement, trust
+                scoring, persistent agent memory
+                <strong>Stack</strong>
+                TypeScript, Node.js, Avalanche, 21+ EVM chains, x402 payment
+                rails, ERC‑8004 onchain identity
+                <strong>Scale</strong>
+                370 tests · 69 MCP tools · live marketplace API
+                <strong>Owned</strong>
+                Protocol design, economy layer, marketplace backend, landing
+                page, SDK extensions
               </div>
             </div>
           </article>

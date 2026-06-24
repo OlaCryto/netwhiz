@@ -6,6 +6,7 @@ import { createPortal } from "react-dom";
 const ITEMS = [
   { name: "Cravely", href: "#cravely", img: "/assets/cravely/home.png" },
   { name: "Cre8", href: "#cre8", img: "/assets/cre8/home-full.png" },
+  { name: "Evalanche", href: "#evalanche", img: "/assets/evalanche/home-full.png" },
 ];
 
 // Selected-work list with a preview card that follows the cursor.
