@@ -1,0 +1,2 @@
+# Cloudflare Pages redirects. Keeps old /portfolio links working.
+/portfolio / 301

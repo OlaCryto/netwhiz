@@ -1,0 +1,125 @@
+// ============================================================
+// Site content — single source of truth for the repeated
+// sections (services, pricing, FAQ) and shared contact links.
+// Edit copy here; the components in app/page.tsx render it.
+// ============================================================
+
+export const contact = {
+  whatsappBook:
+    "https://wa.me/2348104576013?text=Hi%20Olayinka%2C%20can%20we%20schedule%20a%20meeting%20about%20a%20project%3F",
+  whatsapp: "https://wa.me/2348104576013",
+  whatsappDesignBuild:
+    "https://wa.me/2348104576013?text=Hi%20Olayinka%2C%20I%E2%80%99d%20like%20to%20talk%20about%20a%20design%20%2B%20build%20project.",
+  email: "netwhizbusiness@gmail.com",
+  phoneCall: "+234 915 877 1012",
+  phoneWhatsApp: "+234 810 457 6013",
+  github: "https://github.com/OlaCryto",
+  githubLabel: "github.com/OlaCryto",
+  location: "Ado-Ekiti, Nigeria",
+} as const;
+
+export const services: string[] = [
+  "Brand identity & design systems",
+  "Mobile app design & development",
+  "Web apps & landing pages",
+  "UI/UX research & design",
+  "Full-stack engineering",
+  "Real-time backends & APIs",
+  "Complex systems & smart contracts",
+  "Product launch & go-to-market",
+];
+
+export interface PricingTier {
+  name: string;
+  price: string;
+  desc: string;
+  features: string[];
+  mostPopular?: boolean;
+  cta: { label: string; href: string; variant: "primary" | "secondary" };
+}
+
+export const pricingTiers: PricingTier[] = [
+  {
+    name: "1-Week Trial",
+    price: "Quick start",
+    desc: "A small focused deliverable, fast turnaround — the lowest-commitment way to see how we’d work together.",
+    features: [
+      "One focused deliverable",
+      "Daily updates",
+      "WhatsApp & email access",
+      "No long commitment",
+    ],
+    cta: {
+      label: "Start the trial",
+      href: `mailto:${contact.email}?subject=1-week%20trial`,
+      variant: "secondary",
+    },
+  },
+  {
+    name: "Design + Build",
+    price: "Full product",
+    desc: "Brand to public launch — the complete engagement. Best for new customer-facing products and multi-surface platforms.",
+    mostPopular: true,
+    features: [
+      "Brand identity refresh",
+      "Customer mobile app & web",
+      "Staff dashboard",
+      "Launch & handover",
+      "Direct messaging access",
+      "30 days post-launch support",
+    ],
+    cta: {
+      label: "Start a project",
+      href: contact.whatsappDesignBuild,
+      variant: "primary",
+    },
+  },
+  {
+    name: "Custom Scope",
+    price: "Bespoke",
+    desc: "For multi-month engagements with custom scope and embedded delivery.",
+    features: [
+      "Bespoke scope & pricing",
+      "Phased delivery",
+      "Senior engineering + design",
+      "Embedded with your team",
+    ],
+    cta: {
+      label: "Book a call",
+      href: `mailto:${contact.email}?subject=Custom%20scope%20engagement`,
+      variant: "secondary",
+    },
+  },
+];
+
+export interface Faq {
+  q: string;
+  a: string;
+}
+
+export const faqs: Faq[] = [
+  {
+    q: "How do we work together?",
+    a: "We start with a 20‑minute call to align on what you need. If it’s a fit, I send a one‑page proposal with timeline and pricing. We agree, sign a simple contract, and start with a paid week‑one milestone so we both know what working together feels like before the bigger commitment.",
+  },
+  {
+    q: "What’s a typical timeline?",
+    a: "A brand refresh plus a small mobile app is 4–6 weeks. A full multi‑surface product — customer app, staff dashboard, rider dispatch — is 8–12 weeks. I send progress updates daily and a small working demo each week.",
+  },
+  {
+    q: "Can you do design only or development only?",
+    a: "Yes. Most clients want both because that’s where the speed comes from — one person designs and codes without losing fidelity between the two. But I’ll happily split if you already have a designer or an engineering team.",
+  },
+  {
+    q: "Where are you based?",
+    a: "Ado‑Ekiti, Ekiti State, Nigeria. I work in person with clients in Ado‑Ekiti and remote with clients anywhere. For local clients I’ll happily come to your office or branch to kick off.",
+  },
+  {
+    q: "Do you offer ongoing support after launch?",
+    a: "Bug fixes and minor improvements are included for 30 days after launch in the Design + Build package. Longer‑term support is available on a monthly retainer, billed at a flat rate so you always know the cost.",
+  },
+  {
+    q: "How do payments work?",
+    a: "Local Naira transfer for clients in Nigeria, or international payment rails for everyone else. For fixed‑scope work it’s 50% upfront and the balance on delivery; for longer engagements we set monthly milestones.",
+  },
+];
