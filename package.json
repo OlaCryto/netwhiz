@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "cf:login": "wrangler login",
+    "cf:whoami": "wrangler whoami",
+    "deploy": "next build && wrangler pages deploy out --project-name=netwhiz --branch=main"
   },
   "dependencies": {
     "next": "latest",
@@ -17,6 +20,7 @@
     "@types/node": "latest",
     "@types/react": "latest",
     "@types/react-dom": "latest",
-    "typescript": "latest"
+    "typescript": "latest",
+    "wrangler": "latest"
   }
 }
