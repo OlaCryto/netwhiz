@@ -1,3 +1,4 @@
+import Image from "next/image";
 import ThemeToggle from "@/components/ThemeToggle";
 import {
   CalendarIcon,
@@ -73,21 +74,46 @@ export default function Home() {
             </p>
 
             <div className="showcase-cover">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/cravely/home.png" alt="Cravely home screen" />
+              <Image
+                src="/assets/cravely/home.png"
+                alt="Cravely home screen"
+                width={445}
+                height={970}
+                priority
+              />
             </div>
 
             <div className="showcase-grid">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/cravely/restaurant.png" alt="Restaurant menu page" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/cravely/food.png" alt="Food detail page" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/cravely/cart.png" alt="Cart view" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/cravely/payment.png" alt="Payment screen" />
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/assets/cravely/track.png" alt="Live order tracking" />
+              <Image
+                src="/assets/cravely/restaurant.png"
+                alt="Restaurant menu page"
+                width={446}
+                height={972}
+              />
+              <Image
+                src="/assets/cravely/food.png"
+                alt="Food detail page"
+                width={446}
+                height={969}
+              />
+              <Image
+                src="/assets/cravely/cart.png"
+                alt="Cart view"
+                width={446}
+                height={964}
+              />
+              <Image
+                src="/assets/cravely/payment.png"
+                alt="Payment screen"
+                width={447}
+                height={966}
+              />
+              <Image
+                src="/assets/cravely/track.png"
+                alt="Live order tracking"
+                width={444}
+                height={970}
+              />
             </div>
 
             <div className="showcase-body">
@@ -146,14 +172,18 @@ export default function Home() {
               className="showcase-cover"
               style={{ background: "#0a0a0a", padding: "var(--s-6)" }}
             >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
+              <Image
                 src="/assets/cre8/home-full.png"
                 alt="Cre8 home — trending markets, leaderboard, sidebar nav"
+                width={2880}
+                height={1800}
+                sizes="(max-width: 720px) 100vw, 700px"
                 style={{
                   borderRadius: "var(--r-md)",
                   boxShadow: "0 24px 64px -16px rgba(0,0,0,0.5)",
                   maxHeight: "620px",
+                  width: "auto",
+                  height: "auto",
                 }}
               />
             </div>
