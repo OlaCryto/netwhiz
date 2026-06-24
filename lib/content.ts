@@ -5,18 +5,24 @@
 // ============================================================
 
 export const contact = {
-  whatsappBook:
-    "https://wa.me/2348104576013?text=Hi%20Olayinka%2C%20can%20we%20schedule%20a%20meeting%20about%20a%20project%3F",
-  whatsapp: "https://wa.me/2348104576013",
-  whatsappDesignBuild:
-    "https://wa.me/2348104576013?text=Hi%20Olayinka%2C%20I%E2%80%99d%20like%20to%20talk%20about%20a%20design%20%2B%20build%20project.",
+  bookCall: "https://cal.com/netwhiz",
   email: "netwhizbusiness@gmail.com",
-  phoneCall: "+234 915 877 1012",
-  phoneWhatsApp: "+234 810 457 6013",
+  // Opens Gmail compose with the recipient prefilled
+  mailCompose:
+    "https://mail.google.com/mail/u/0/?to=netwhizbusiness@gmail.com&fs=1&tf=cm",
+  x: "https://x.com/NetWhizCrypto",
+  xLabel: "@NetWhizCrypto",
   github: "https://github.com/OlaCryto",
   githubLabel: "github.com/OlaCryto",
-  location: "Ado-Ekiti, Nigeria",
+  phoneCall: "+234 915 877 1012",
+  location: "Available worldwide",
 } as const;
+
+// Gmail compose deep-link, optionally with a prefilled subject.
+export const mailComposeUrl = (subject?: string) =>
+  `https://mail.google.com/mail/u/0/?to=${contact.email}${
+    subject ? `&su=${encodeURIComponent(subject)}` : ""
+  }&fs=1&tf=cm`;
 
 export const services: string[] = [
   "Brand identity & design systems",
@@ -46,12 +52,12 @@ export const pricingTiers: PricingTier[] = [
     features: [
       "One focused deliverable",
       "Daily updates",
-      "WhatsApp & email access",
+      "Direct chat & email access",
       "No long commitment",
     ],
     cta: {
       label: "Start the trial",
-      href: `mailto:${contact.email}?subject=1-week%20trial`,
+      href: mailComposeUrl("1-week trial"),
       variant: "secondary",
     },
   },
@@ -70,7 +76,7 @@ export const pricingTiers: PricingTier[] = [
     ],
     cta: {
       label: "Start a project",
-      href: contact.whatsappDesignBuild,
+      href: contact.bookCall,
       variant: "primary",
     },
   },
@@ -86,7 +92,7 @@ export const pricingTiers: PricingTier[] = [
     ],
     cta: {
       label: "Book a call",
-      href: `mailto:${contact.email}?subject=Custom%20scope%20engagement`,
+      href: mailComposeUrl("Custom scope engagement"),
       variant: "secondary",
     },
   },
@@ -112,7 +118,7 @@ export const faqs: Faq[] = [
   },
   {
     q: "Where are you based?",
-    a: "Ado‑Ekiti, Ekiti State, Nigeria. I work in person with clients in Ado‑Ekiti and remote with clients anywhere. For local clients I’ll happily come to your office or branch to kick off.",
+    a: "I’m based in Nigeria and work remotely with clients anywhere in the world. For local clients I’m happy to meet in person to kick off.",
   },
   {
     q: "Do you offer ongoing support after launch?",

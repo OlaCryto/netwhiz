@@ -2,18 +2,25 @@
 
 import { MoonIcon, SunIcon } from "./icons";
 
-// The initial theme is set before paint by the inline script in app/layout.tsx,
-// so here we only handle the toggle click and persist the choice.
+// Initial theme is set before paint by the inline script in app/layout.tsx.
 export default function ThemeToggle() {
   function toggle() {
     const root = document.documentElement;
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    try {
-      localStorage.setItem("theme", next);
-    } catch {
-      // ignore (e.g. storage disabled)
-    }
+    const apply = () => {
+      root.setAttribute("data-theme", next);
+      try {
+        localStorage.setItem("theme", next);
+      } catch {
+        // ignore
+      }
+    };
+    // Smooth crossfade where supported.
+    const d = document as Document & {
+      startViewTransition?: (cb: () => void) => void;
+    };
+    if (d.startViewTransition) d.startViewTransition(apply);
+    else apply();
   }
 
   return (

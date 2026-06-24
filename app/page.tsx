@@ -1,20 +1,22 @@
 import Image from "next/image";
-import ThemeToggle from "@/components/ThemeToggle";
+import LogoMark from "@/components/LogoMark";
+import WorkList from "@/components/WorkList";
 import {
   CalendarIcon,
   CheckIcon,
   CheckMiniIcon,
-  WhatsAppIcon,
+  MailIcon,
 } from "@/components/icons";
 import { contact, faqs, pricingTiers, services } from "@/lib/content";
 
 export default function Home() {
   return (
-    <>
-      <ThemeToggle />
-
-      <main className="page-wide">
-        {/* ===================== HERO ===================== */}
+    <div className="layout">
+      <aside className="bio">
+        <a className="brand" href="/" aria-label="netwhiz — home">
+          <LogoMark className="brand-mark" />
+        </a>
+        {/* ===================== HERO / IDENTITY ===================== */}
         <header className="hero-block">
           <span className="hero-eyebrow">
             <span
@@ -26,32 +28,73 @@ export default function Home() {
                 display: "inline-block",
               }}
             />
-            Available for new work
+            Available for work
           </span>
-          <p className="hero-stats">
-            One live full-stack platform shipped. One full mobile product
-            designed end-to-end. Ado-Ekiti, Nigeria.
-          </p>
           <h1 className="hero-headline">
             A solo product, brand, and engineering studio{" "}
             <span className="accent">for clients who care about quality.</span>
           </h1>
           <p className="hero-sub">
-            I design and build complete digital products — brand, interface,
+            I design and build complete digital products, brand, interface,
             frontend, backend, and launch. Solo, focused, and fast.
           </p>
           <div className="hero-ctas">
-            <a className="btn-primary" href={contact.whatsappBook}>
+            <a
+              className="btn-primary"
+              href={contact.bookCall}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <CalendarIcon />
-              Book a meeting
+              Book a call
             </a>
-            <a className="btn-secondary" href={contact.whatsapp}>
-              <WhatsAppIcon />
-              Message on WhatsApp
+            <a
+              className="btn-secondary"
+              href={contact.mailCompose}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <MailIcon />
+              Email
             </a>
           </div>
         </header>
 
+        {/* Lists shown in the split left panel (what I do, work, contact) */}
+        <div className="bio-extra">
+          <section className="bio-list">
+            <h2 className="bio-list-h">What I do</h2>
+            <ul>
+              {services.map((s) => (
+                <li className="bio-row" key={s}>
+                  {s}
+                </li>
+              ))}
+            </ul>
+          </section>
+
+          <WorkList />
+
+          <div className="bio-contact">
+            <a
+              href={contact.mailCompose}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              {contact.email}
+            </a>
+            <a href={contact.github} target="_blank" rel="noopener noreferrer">
+              {contact.githubLabel}
+            </a>
+            <a href={contact.x} target="_blank" rel="noopener noreferrer">
+              {contact.xLabel}
+            </a>
+            <span>{contact.location}</span>
+          </div>
+        </div>
+      </aside>
+
+      <div className="work">
         {/* ===================== SHOWCASE ===================== */}
         <section className="showcase">
           <div className="showcase-section-h">
@@ -60,7 +103,7 @@ export default function Home() {
           </div>
 
           {/* Cravely */}
-          <article className="showcase-item">
+          <article className="showcase-item" id="cravely">
             <div className="showcase-meta-row">
               <span className="showcase-tag">Product · Mobile</span>
               <span className="showcase-meta-right">
@@ -155,7 +198,7 @@ export default function Home() {
           </article>
 
           {/* Cre8 */}
-          <article className="showcase-item">
+          <article className="showcase-item" id="cre8">
             <div className="showcase-meta-row">
               <span className="showcase-tag">Product · Full-Stack</span>
               <span className="showcase-meta-right">
@@ -170,7 +213,7 @@ export default function Home() {
 
             <div
               className="showcase-cover"
-              style={{ background: "#0a0a0a", padding: "var(--s-6)" }}
+              style={{ background: "#10120F", padding: "var(--s-6)" }}
             >
               <Image
                 src="/assets/cre8/home-full.png"
@@ -321,35 +364,55 @@ export default function Home() {
         <section className="footer-cta-block">
           <h2 className="footer-cta-h">Let’s build something good.</h2>
           <p className="footer-cta-sub">
-            Available for new engagements. Send a note, book a 20‑minute call, or
-            message on WhatsApp — whatever’s easiest.
+            Available for new engagements. Send a note or book a quick call —
+            whatever’s easiest.
           </p>
 
           <div className="footer-cta-meta">
             <div className="footer-cta-ctas">
-              <a className="btn-primary" href={contact.whatsappBook}>
+              <a
+                className="btn-primary"
+                href={contact.bookCall}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <CalendarIcon />
-                Book a meeting
+                Book a call
               </a>
-              <a className="btn-secondary" href={contact.whatsapp}>
-                <WhatsAppIcon />
-                Message on WhatsApp
+              <a
+                className="btn-secondary"
+                href={contact.mailCompose}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MailIcon />
+                Email
               </a>
             </div>
             <div className="footer-meta-info">
-              <a href={`mailto:${contact.email}`}>{contact.email}</a>
+              <a
+                href={contact.mailCompose}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {contact.email}
+              </a>
               <br />
               {contact.phoneCall} (call)
               <br />
-              {contact.phoneWhatsApp} (WhatsApp)
+              <a href={contact.x} target="_blank" rel="noopener noreferrer">
+                {contact.xLabel}
+              </a>
               <br />
-              <a href={contact.github}>{contact.githubLabel}</a>
+              <a href={contact.github} target="_blank" rel="noopener noreferrer">
+                {contact.githubLabel}
+              </a>
               <br />
               {contact.location}
             </div>
           </div>
         </section>
-      </main>
-    </>
+      </div>
+    </div>
   );
 }
