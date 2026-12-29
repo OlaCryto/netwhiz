@@ -4,7 +4,7 @@ export const dynamic = "force-static";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "netwhiz — Product, Brand & Engineering Studio",
+    name: "netwhiz | Product, Brand & Engineering Studio",
     short_name: "netwhiz",
     description:
       "A solo product, brand & engineering studio for clients who care about quality.",

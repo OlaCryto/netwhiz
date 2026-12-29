@@ -19,14 +19,14 @@ const geistMono = Geist_Mono({
   variable: "--font-mono",
 });
 
-const TITLE = "netwhiz — Product, Brand & Engineering Studio";
+const TITLE = "netwhiz | Product, Brand & Engineering Studio";
 const DESCRIPTION =
-  "A solo product, brand & engineering studio for clients who care about quality — from brand to launch, design to production code.";
+  "A solo product, brand & engineering studio for clients who care about quality. From brand to launch, design to production code.";
 const OG_IMAGE = {
   url: "/og.png",
   width: 1200,
   height: 630,
-  alt: "netwhiz — a solo product, brand & engineering studio",
+  alt: "netwhiz, a solo product, brand & engineering studio",
   type: "image/png",
 };
 
@@ -105,7 +105,7 @@ const jsonLd = {
       alternateName: "netwhiz",
       url: "https://netwhiz.work",
       image: "https://netwhiz.work/og.png",
-      jobTitle: "Product, brand & engineering — solo studio",
+      jobTitle: "Product, brand & engineering (solo studio)",
       sameAs: ["https://x.com/NetWhizCrypto", "https://github.com/OlaCryto"],
       knowsAbout: [
         "Product design",

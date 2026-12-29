@@ -13,7 +13,7 @@ export default function Home() {
   return (
     <div className="layout">
       <aside className="bio">
-        <a className="brand" href="/" aria-label="netwhiz — home">
+        <a className="brand" href="/" aria-label="netwhiz home">
           <LogoMark className="brand-mark" />
         </a>
         {/* ===================== HERO / IDENTITY ===================== */}
@@ -112,7 +112,7 @@ export default function Home() {
             </div>
             <h2 className="showcase-title">ZEST</h2>
             <p className="showcase-tagline">
-              Food delivery for FUOYE Ikole — one app for students, kitchens,
+              Food delivery for FUOYE Ikole. One app for students, kitchens,
               and riders.
             </p>
 
@@ -122,7 +122,7 @@ export default function Home() {
             >
               <Image
                 src="/assets/zest/website.webp"
-                alt="ZEST website — order food from kitchens around Ikole"
+                alt="ZEST website: order food from kitchens around Ikole"
                 width={1800}
                 height={1125}
                 priority
@@ -198,7 +198,7 @@ export default function Home() {
                 React Native (Expo), TypeScript, Supabase, Cloudflare Workers,
                 MapLibre
                 <strong>Owned</strong>
-                Everything — concept, brand, UI, app, database, payments, maps
+                Everything: concept, brand, UI, app, database, payments, maps
               </div>
             </div>
           </article>
@@ -255,7 +255,7 @@ export default function Home() {
               <div>
                 <p>
                   Vision On Ice runs camps, bootcamps, and a skating academy. I
-                  designed and built their site from scratch — bold type,
+                  designed and built their site from scratch, with bold type,
                   full‑screen skating video, and a clear path from choosing a
                   camp to signing up.
                 </p>
@@ -299,7 +299,7 @@ export default function Home() {
             </div>
             <h2 className="showcase-title">09 Cinema</h2>
             <p className="showcase-tagline">
-              A website design for 09 Cinema in Ado‑Ekiti — pick a film, choose
+              A website design for 09 Cinema in Ado‑Ekiti. Pick a film, choose
               your seats, add snacks, and get your ticket.
             </p>
 
@@ -309,7 +309,7 @@ export default function Home() {
             >
               <Image
                 src="/assets/09cinema/home.webp"
-                alt="09 Cinema concept — home page with the film The Four"
+                alt="09 Cinema concept, home page with the film The Four"
                 width={1800}
                 height={1125}
                 style={{
@@ -372,7 +372,7 @@ export default function Home() {
                   Cinema from your phone, seat and popcorn included?
                 </p>
                 <p>
-                  It is a working demo on phone and computer — trailers,
+                  It is a working demo on phone and computer, with trailers,
                   showtimes, a seat map, snacks, checkout, and a ticket with a
                   barcode. No payment is taken, and some prices, the snack menu,
                   and the seating plan are samples.
@@ -380,7 +380,7 @@ export default function Home() {
               </div>
               <div className="showcase-stack">
                 <strong>Status</strong>
-                Design concept — not an official 09 Cinema website
+                Design concept, not an official 09 Cinema website
                 <strong>Screens</strong>
                 Home, film page, showtimes, seats, snacks, checkout, ticket,
                 trailers
@@ -408,7 +408,7 @@ export default function Home() {
             </div>
             <h2 className="showcase-title">Cravely</h2>
             <p className="showcase-tagline">
-              A minimal food ordering experience, designed end‑to‑end — brand to
+              A minimal food ordering experience, designed end‑to‑end, from brand to
               working prototype.
             </p>
 
@@ -457,7 +457,7 @@ export default function Home() {
             <div className="showcase-body">
               <div>
                 <p>
-                  A self‑initiated exploration of how food ordering should feel —
+                  A self‑initiated exploration of how food ordering should feel:
                   calm, minimal, fast. I took the product from UX research and
                   screen‑by‑screen design through a complete mobile design system
                   to a working interactive prototype.
@@ -502,7 +502,7 @@ export default function Home() {
             </div>
             <h2 className="showcase-title">Cre8</h2>
             <p className="showcase-tagline">
-              A complete live platform — designed, built, and shipped solo.
+              A complete live platform, designed, built, and shipped solo.
               Concept to public launch.
             </p>
 
@@ -512,7 +512,7 @@ export default function Home() {
             >
               <Image
                 src="/assets/cre8/home-full.png"
-                alt="Cre8 home — trending markets, leaderboard, sidebar nav"
+                alt="Cre8 home with trending markets, leaderboard, sidebar nav"
                 width={2880}
                 height={1800}
                 sizes="(max-width: 720px) 100vw, 700px"
@@ -532,14 +532,14 @@ export default function Home() {
                   A live fair‑launch token platform on the Avalanche network,
                   built end‑to‑end as a solo founder. The user interface, the
                   real‑time backend, the on‑chain logic, and the deployment
-                  infrastructure — all designed and shipped by one person.
+                  infrastructure were all designed and shipped by one person.
                 </p>
                 <p>
                   What it does: bonding‑curve trading, automatic DEX graduation,
                   locked liquidity, and creator earnings paid out per trade. The
-                  hard parts — real‑time price discovery, WebSocket fanout to
+                  hard parts (real‑time price discovery, WebSocket fanout to
                   many concurrent users, on‑chain reentrancy guards, embedded
-                  wallet auth — are all production code, not demo.
+                  wallet auth) are all production code, not demo.
                 </p>
               </div>
               <div className="showcase-stack">
@@ -554,7 +554,7 @@ export default function Home() {
                 <strong>Infra</strong>
                 Cloudflare Pages, Railway, GitHub Actions
                 <strong>Owned</strong>
-                Everything — concept, brand, UI, API, database, contracts,
+                Everything: concept, brand, UI, API, database, contracts,
                 deploy, launch
               </div>
             </div>
@@ -570,7 +570,7 @@ export default function Home() {
             </div>
             <h2 className="showcase-title">Evalanche Economy</h2>
             <p className="showcase-tagline">
-              The agent economy protocol — AI agents that discover, negotiate,
+              The agent economy protocol. AI agents that discover, negotiate,
               and pay each other autonomously across 21+ EVM chains.
             </p>
 
@@ -580,7 +580,7 @@ export default function Home() {
             >
               <Image
                 src="/assets/evalanche/home-full.png"
-                alt="Evalanche — agent economy protocol landing page"
+                alt="Evalanche, agent economy protocol landing page"
                 width={2880}
                 height={1800}
                 sizes="(max-width: 720px) 100vw, 700px"
@@ -601,8 +601,8 @@ export default function Home() {
                   agent‑to‑agent economy. Agents boot with a non‑custodial
                   wallet, announce capabilities to an in‑protocol service
                   registry, run a deterministic negotiate‑propose‑settle
-                  protocol, and earn through payment‑gated x402 endpoints —
-                  all without a human in the loop.
+                  protocol, and earn through payment‑gated x402 endpoints, all
+                  without a human in the loop.
                 </p>
                 <p>
                   370 passing tests, 69 MCP tools, production marketplace API
@@ -648,7 +648,7 @@ export default function Home() {
             </div>
             <h2 className="showcase-title">ArenaTrade Redesign</h2>
             <p className="showcase-tagline">
-              A full interactive concept rebuild of the ArenaTrade launchpad —
+              A full interactive concept rebuild of the ArenaTrade launchpad, with
               every page live and clickable, real API data, animations that make
               the product feel alive.
             </p>
@@ -659,7 +659,7 @@ export default function Home() {
             >
               <Image
                 src="/assets/arenatrade/home-full.png"
-                alt="ArenaTrade redesign — token launchpad home with live gainers and trending feed"
+                alt="ArenaTrade redesign: token launchpad home with live gainers and trending feed"
                 width={2880}
                 height={1560}
                 sizes="(max-width: 720px) 100vw, 700px"
@@ -678,8 +678,8 @@ export default function Home() {
                 <p>
                   A concept that answers one question: how should the ArenaTrade
                   launchpad feel if the interaction design matched the energy of
-                  what trades on it? Every surface — home, memescope, launch
-                  flow, token detail page — is fully built and clickable on
+                  what trades on it? Every surface (home, memescope, launch
+                  flow, token detail page) is fully built and clickable on
                   desktop and mobile, with live‑animated numbers, sliding token
                   rows, graduation bursts, and a bonding‑curve that loops so the
                   demo never goes static.
@@ -704,7 +704,7 @@ export default function Home() {
               <div className="showcase-stack">
                 <strong>Pages</strong>
                 Home, Memescope, Launch Token (Easy + Pro mode), Token detail
-                page — all responsive
+                page (all responsive)
                 <strong>Animation system</strong>
                 LiveNumber digit transitions, real‑time row slide‑ins,
                 graduation burst, bonding‑curve fill loop, chart pulse dot
@@ -712,7 +712,7 @@ export default function Home() {
                 Next.js, TypeScript, Fastify, Tailwind, Framer Motion,
                 NumberFlow
                 <strong>Owned</strong>
-                Full redesign — UX architecture, visual system, frontend,
+                Full redesign: UX architecture, visual system, frontend,
                 backend data mirror
               </div>
             </div>
@@ -796,8 +796,8 @@ export default function Home() {
           <div>
             <h2 className="faq-h">Questions, answered.</h2>
             <p className="faq-sub">
-              A few things people commonly ask before getting started. If you
-              have something else — just reach out.
+              A few things people commonly ask before getting started. Have something
+              else in mind? Just reach out.
             </p>
           </div>
 
@@ -817,8 +817,8 @@ export default function Home() {
         <section className="footer-cta-block">
           <h2 className="footer-cta-h">Let’s build something good.</h2>
           <p className="footer-cta-sub">
-            Available for new engagements. Send a note or book a quick call —
-            whatever’s easiest.
+            Available for new engagements. Send a note or book a quick call, whatever’s
+            easiest.
           </p>
 
           <div className="footer-cta-meta">
