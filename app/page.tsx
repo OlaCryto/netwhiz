@@ -86,7 +86,7 @@ export default function Home() {
             <a href={contact.github} target="_blank" rel="noopener noreferrer">
               {contact.githubLabel}
             </a>
-            <a href={contact.x} target="_blank" rel="noopener noreferrer">
+            <a href={contact.x} target="_blank" rel="noopener noreferrer" style={{ fontFeatureSettings: '"calt" 0' }}>
               {contact.xLabel}
             </a>
             <span>{contact.location}</span>
@@ -853,7 +853,7 @@ export default function Home() {
               <br />
               {contact.phoneCall} (call)
               <br />
-              <a href={contact.x} target="_blank" rel="noopener noreferrer">
+              <a href={contact.x} target="_blank" rel="noopener noreferrer" style={{ fontFeatureSettings: '"calt" 0' }}>
                 {contact.xLabel}
               </a>
               <br />

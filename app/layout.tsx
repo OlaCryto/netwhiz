@@ -70,8 +70,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    site: "@NetWhizCrypto",
-    creator: "@NetWhizCrypto",
+    site: "@0xCarterOnChain",
+    creator: "@0xCarterOnChain",
     title: TITLE,
     description: DESCRIPTION,
     images: [OG_IMAGE.url],
@@ -106,7 +106,7 @@ const jsonLd = {
       url: "https://netwhiz.work",
       image: "https://netwhiz.work/og.png",
       jobTitle: "Product, brand & engineering (solo studio)",
-      sameAs: ["https://x.com/NetWhizCrypto", "https://github.com/OlaCryto"],
+      sameAs: ["https://x.com/0xCarterOnChain", "https://github.com/OlaCryto"],
       knowsAbout: [
         "Product design",
         "Brand identity & design systems",

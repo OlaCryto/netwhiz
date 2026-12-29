@@ -10,8 +10,8 @@ export const contact = {
   // Opens Gmail compose with the recipient prefilled
   mailCompose:
     "https://mail.google.com/mail/u/0/?to=netwhizbusiness@gmail.com&fs=1&tf=cm",
-  x: "https://x.com/NetWhizCrypto",
-  xLabel: "@NetWhizCrypto",
+  x: "https://x.com/0xCarterOnChain",
+  xLabel: "@0xCarterOnChain",
   github: "https://github.com/OlaCryto",
   githubLabel: "github.com/OlaCryto",
   phoneCall: "+234 915 877 1012",
