@@ -99,8 +99,304 @@ export default function Home() {
         <section className="showcase">
           <div className="showcase-section-h">
             <h2>Selected Work</h2>
-            <span className="count">04 projects</span>
+            <span className="count">07 projects</span>
           </div>
+
+          {/* ZEST */}
+          <article className="showcase-item" id="zest">
+            <div className="showcase-meta-row">
+              <span className="showcase-tag">Product · Full-Stack</span>
+              <span className="showcase-meta-right">
+                Founder &amp; Builder · Launching soon
+              </span>
+            </div>
+            <h2 className="showcase-title">ZEST</h2>
+            <p className="showcase-tagline">
+              Food delivery for FUOYE Ikole — one app for students, kitchens,
+              and riders.
+            </p>
+
+            <div
+              className="showcase-cover"
+              style={{ background: "#F85A05", padding: "var(--s-6)" }}
+            >
+              <Image
+                src="/assets/zest/website.webp"
+                alt="ZEST website — order food from kitchens around Ikole"
+                width={1800}
+                height={1125}
+                priority
+                style={{
+                  borderRadius: "var(--r-md)",
+                  boxShadow: "0 24px 64px -16px rgba(0,0,0,0.5)",
+                  maxHeight: "620px",
+                  width: "min(100%, 992px)",
+                  height: "auto",
+                }}
+              />
+            </div>
+
+            <div className="showcase-grid four">
+              <Image
+                src="/assets/zest/home.webp"
+                alt="ZEST home screen with dishes and kitchens"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/zest/on-the-way.webp"
+                alt="Student following a rider on the map"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/zest/kitchen-orders.webp"
+                alt="Kitchen dashboard with a new order to accept"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/zest/rider.webp"
+                alt="Rider asking the student for the delivery code"
+                width={780}
+                height={1688}
+              />
+            </div>
+
+            <div className="showcase-body">
+              <div>
+                <p>
+                  Students find a kitchen, order, pay online, and follow their
+                  rider on a map. Kitchens accept orders and run their menu from
+                  their own dashboard. Riders get the pickup, the route, and the
+                  handover on one screen.
+                </p>
+                <p>
+                  It is built to run as a real business: delivery priced by road
+                  distance, handovers confirmed with a code, and kitchens and
+                  riders withdrawing their own earnings. The app is built and
+                  getting ready to open, so the screens here show sample
+                  kitchens and orders.{" "}
+                  <a
+                    href="https://getzest.ng"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      fontWeight: 600,
+                      borderBottom: "1px solid var(--ink)",
+                      color: "var(--ink)",
+                    }}
+                  >
+                    Visit getzest.ng →
+                  </a>
+                </p>
+              </div>
+              <div className="showcase-stack">
+                <strong>Apps</strong>
+                Student app, kitchen dashboard, rider app, admin panel
+                <strong>Stack</strong>
+                React Native (Expo), TypeScript, Supabase, Cloudflare Workers,
+                MapLibre
+                <strong>Owned</strong>
+                Everything — concept, brand, UI, app, database, payments, maps
+              </div>
+            </div>
+          </article>
+
+          {/* Vision On Ice */}
+          <article className="showcase-item" id="visiononice">
+            <div className="showcase-meta-row">
+              <span className="showcase-tag">Client Work · Full-Stack</span>
+              <span className="showcase-meta-right">
+                Solo Designer &amp; Developer · Live 2026
+              </span>
+            </div>
+            <h2 className="showcase-title">Vision On Ice</h2>
+            <p className="showcase-tagline">
+              A website and registration system for a figure skating camp
+              business in the Netherlands.
+            </p>
+
+            <div
+              className="showcase-cover"
+              style={{ background: "#DDE3E6", padding: "var(--s-6)" }}
+            >
+              <Image
+                src="/assets/visiononice/home.webp"
+                alt="Vision On Ice home page with full-screen skating video"
+                width={1800}
+                height={1125}
+                style={{
+                  borderRadius: "var(--r-md)",
+                  boxShadow: "0 24px 64px -16px rgba(0,0,0,0.5)",
+                  maxHeight: "620px",
+                  width: "min(100%, 992px)",
+                  height: "auto",
+                }}
+              />
+            </div>
+
+            <div className="showcase-grid two">
+              <Image
+                src="/assets/visiononice/camps.webp"
+                alt="Camps and academy programmes with dates and prices"
+                width={1800}
+                height={1125}
+              />
+              <Image
+                src="/assets/visiononice/register.webp"
+                alt="Registration page for a skating bootcamp"
+                width={1800}
+                height={1125}
+              />
+            </div>
+
+            <div className="showcase-body">
+              <div>
+                <p>
+                  Vision On Ice runs camps, bootcamps, and a skating academy. I
+                  designed and built their site from scratch — bold type,
+                  full‑screen skating video, and a clear path from choosing a
+                  camp to signing up.
+                </p>
+                <p>
+                  Skaters pick a package, choose their days, and see the price
+                  update as they go. Behind it is an admin panel where the
+                  client runs camps, registrations, and payments without
+                  needing a developer.{" "}
+                  <a
+                    href="https://visiononice.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      fontWeight: 600,
+                      borderBottom: "1px solid var(--ink)",
+                      color: "var(--ink)",
+                    }}
+                  >
+                    View live →
+                  </a>
+                </p>
+              </div>
+              <div className="showcase-stack">
+                <strong>Pages</strong>
+                Home, camps, academy, registration, admin panel
+                <strong>Stack</strong>
+                Next.js, TypeScript, MySQL, Drizzle, Tailwind, Motion
+                <strong>Owned</strong>
+                Design, frontend, backend, database, deployment
+              </div>
+            </div>
+          </article>
+
+          {/* 09 Cinema (design concept) */}
+          <article className="showcase-item" id="09cinema">
+            <div className="showcase-meta-row">
+              <span className="showcase-tag">Design Concept · Web</span>
+              <span className="showcase-meta-right">
+                Concept &amp; Build · 2026
+              </span>
+            </div>
+            <h2 className="showcase-title">09 Cinema</h2>
+            <p className="showcase-tagline">
+              A website design for 09 Cinema in Ado‑Ekiti — pick a film, choose
+              your seats, add snacks, and get your ticket.
+            </p>
+
+            <div
+              className="showcase-cover"
+              style={{ background: "#1A0E0D", padding: "var(--s-6)" }}
+            >
+              <Image
+                src="/assets/09cinema/home.webp"
+                alt="09 Cinema concept — home page with the film The Four"
+                width={1800}
+                height={1125}
+                style={{
+                  borderRadius: "var(--r-md)",
+                  boxShadow: "0 24px 64px -16px rgba(0,0,0,0.5)",
+                  maxHeight: "620px",
+                  width: "min(100%, 992px)",
+                  height: "auto",
+                }}
+              />
+            </div>
+
+            <div className="showcase-grid two">
+              <Image
+                src="/assets/09cinema/seats.webp"
+                alt="Choosing seats on the seat map"
+                width={1800}
+                height={1125}
+              />
+              <Image
+                src="/assets/09cinema/snacks.webp"
+                alt="Adding popcorn and drinks before paying"
+                width={1800}
+                height={1125}
+              />
+            </div>
+
+            <div className="showcase-grid four">
+              <Image
+                src="/assets/09cinema/phone-film.webp"
+                alt="Film page on a phone"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/09cinema/phone-snacks.webp"
+                alt="Snacks page on a phone"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/09cinema/phone-checkout.webp"
+                alt="Checkout on a phone"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/09cinema/phone-ticket.webp"
+                alt="Ticket with a barcode on a phone"
+                width={780}
+                height={1688}
+              />
+            </div>
+
+            <div className="showcase-body">
+              <div>
+                <p>
+                  This is a design concept, not the cinema’s official website. It
+                  answers one question: what if you could book a film at 09
+                  Cinema from your phone, seat and popcorn included?
+                </p>
+                <p>
+                  It is a working demo on phone and computer — trailers,
+                  showtimes, a seat map, snacks, checkout, and a ticket with a
+                  barcode. No payment is taken, and some prices, the snack menu,
+                  and the seating plan are samples.
+                </p>
+              </div>
+              <div className="showcase-stack">
+                <strong>Status</strong>
+                Design concept — not an official 09 Cinema website
+                <strong>Screens</strong>
+                Home, film page, showtimes, seats, snacks, checkout, ticket,
+                trailers
+                <strong>Stack</strong>
+                Next.js, TypeScript, CSS
+                <strong>Design reference</strong>
+                <a
+                  href="https://www.behance.net/gallery/260222823/ASTRAEVE-Premium-Cinema-Booking-App-UIUX-Design"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ASTRÆVE on Behance
+                </a>
+              </div>
+            </div>
+          </article>
 
           {/* Cravely */}
           <article className="showcase-item" id="cravely">
@@ -122,7 +418,6 @@ export default function Home() {
                 alt="Cravely home screen"
                 width={445}
                 height={970}
-                priority
               />
             </div>
 

@@ -610,6 +610,7 @@ strong { font-weight: 600; color: var(--ink); }
 
 .showcase-item {
   margin-bottom: var(--s-10);
+  scroll-margin-top: calc(var(--s-8) + 44px); /* links to #project stop clear of the corner buttons */
 }
 .showcase-item:last-child { margin-bottom: 0; }
 
@@ -691,6 +692,13 @@ strong { font-weight: 600; color: var(--ink); }
   background: var(--card-soft);
   display: block;
   box-shadow: var(--shadow-card);
+}
+/* Fixed columns, so a row of 2 or 4 never leaves one picture alone */
+.showcase-grid.two { grid-template-columns: repeat(2, 1fr); }
+.showcase-grid.four { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 560px) {
+  .showcase-grid.two { grid-template-columns: 1fr; }
+  .showcase-grid.four { grid-template-columns: repeat(2, 1fr); }
 }
 
 .showcase-body {
