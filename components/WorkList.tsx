@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 
 const ITEMS = [
+  { name: "Favour Hair Luxe", href: "#favourhairluxe", img: "/assets/favourhairluxe/home.webp" },
   { name: "ZEST", href: "#zest", img: "/assets/zest/website.webp" },
   { name: "Vision On Ice", href: "#visiononice", img: "/assets/visiononice/home.webp" },
   { name: "09 Cinema (design concept)", href: "#09cinema", img: "/assets/09cinema/home.webp" },

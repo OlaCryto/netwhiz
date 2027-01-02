@@ -99,8 +99,123 @@ export default function Home() {
         <section className="showcase">
           <div className="showcase-section-h">
             <h2>Selected Work</h2>
-            <span className="count">07 projects</span>
+            <span className="count">08 projects</span>
           </div>
+
+          {/* Favour Hair Luxe */}
+          <article className="showcase-item" id="favourhairluxe">
+            <div className="showcase-meta-row">
+              <span className="showcase-tag">Brand · Online Shop</span>
+              <span className="showcase-meta-right">
+                Solo Designer &amp; Developer · Live 2027
+              </span>
+            </div>
+            <h2 className="showcase-title">Favour Hair Luxe</h2>
+            <p className="showcase-tagline">
+              A new brand and online shop for a wig maker in Ekiti who ships
+              across Nigeria and worldwide.
+            </p>
+
+            <div
+              className="showcase-cover"
+              style={{ background: "#DDBFAE", padding: "var(--s-6)" }}
+            >
+              <Image
+                src="/assets/favourhairluxe/home.webp"
+                alt="Favour Hair Luxe home page with the words Luxury for less"
+                width={1800}
+                height={1125}
+                priority
+                style={{
+                  borderRadius: "var(--r-md)",
+                  boxShadow: "0 24px 64px -16px rgba(0,0,0,0.5)",
+                  maxHeight: "620px",
+                  width: "min(100%, 992px)",
+                  height: "auto",
+                }}
+              />
+            </div>
+
+            <div className="showcase-grid two">
+              <Image
+                src="/assets/favourhairluxe/shop.webp"
+                alt="All wigs with photos, videos and prices"
+                width={1800}
+                height={1125}
+              />
+              <Image
+                src="/assets/favourhairluxe/admin.webp"
+                alt="Admin dashboard with revenue and orders"
+                width={1800}
+                height={1125}
+              />
+            </div>
+
+            <div className="showcase-grid four">
+              <Image
+                src="/assets/favourhairluxe/phone-home.webp"
+                alt="Home page on a phone"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/favourhairluxe/phone-shop.webp"
+                alt="Wigs on a phone"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/favourhairluxe/phone-wig.webp"
+                alt="Curly wig page on a phone"
+                width={780}
+                height={1688}
+              />
+              <Image
+                src="/assets/favourhairluxe/phone-bag.webp"
+                alt="Bag and order form on a phone"
+                width={780}
+                height={1688}
+              />
+            </div>
+
+            <div className="showcase-body">
+              <div>
+                <p>
+                  Every wig is made to order. I designed the logo, where the F
+                  is a woman with her hair blowing over the name, and built a
+                  shop that shows each wig in real photos and videos. Shoppers
+                  pick a length, fill their bag, and the order opens in
+                  WhatsApp, ready to send.
+                </p>
+                <p>
+                  Behind it is an admin made for a phone. She adds wigs and
+                  videos, runs sales, follows orders and revenue, and changes
+                  the words and pictures on the site without a developer. The
+                  dashboard here shows sample orders.{" "}
+                  <a
+                    href="https://favourhairluxe.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{
+                      fontWeight: 600,
+                      borderBottom: "1px solid var(--ink)",
+                      color: "var(--ink)",
+                    }}
+                  >
+                    Visit favourhairluxe.com →
+                  </a>
+                </p>
+              </div>
+              <div className="showcase-stack">
+                <strong>Pages</strong>
+                Home, shop, wig pages, custom wigs, revamps, bag, admin panel
+                <strong>Stack</strong>
+                Next.js, TypeScript, Cloudflare Workers, D1, R2
+                <strong>Owned</strong>
+                Everything: logo, design, shop, admin, database, launch
+              </div>
+            </div>
+          </article>
 
           {/* ZEST */}
           <article className="showcase-item" id="zest">
@@ -125,7 +240,6 @@ export default function Home() {
                 alt="ZEST website: order food from kitchens around Ikole"
                 width={1800}
                 height={1125}
-                priority
                 style={{
                   borderRadius: "var(--r-md)",
                   boxShadow: "0 24px 64px -16px rgba(0,0,0,0.5)",
